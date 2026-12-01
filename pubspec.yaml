@@ -1,0 +1,36 @@
+name: toastification
+description: "A new Flutter package project."
+version: 0.2.1
+homepage: "https://github.com/SwanFlutter/toastification"
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.12.0
+  cupertino_ui: ^1.1.7
+
+  equatable: '>=3.0.0'
+  uuid: ^4.6.0
+  pausable_timer: ^3.1.0+3
+  collection: ^1.19.1
+  iconsax_flutter: ^1.0.1
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  test: ^1.25.8
+  mockito: ^5.4.5
+  build_runner: ^2.4.14
+
+
+
+  fake_async: any
+flutter:
+
+
